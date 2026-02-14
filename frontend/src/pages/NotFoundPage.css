@@ -1,0 +1,46 @@
+.not-found-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #0f172a;
+    color: #fff;
+    text-align: center;
+    padding: 2rem;
+}
+
+.not-found-page h1 {
+    font-size: 6rem;
+    font-weight: 700;
+    margin: 0;
+    color: #fff;
+}
+
+.not-found-page h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 0.5rem 0 2rem 0;
+    color: #94a3b8;
+}
+
+.home-button {
+    display: inline-block;
+    padding: 0.875rem 1.75rem;
+    background: #3b82f6;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.home-button:hover {
+    background: #2563eb;
+}
+
+@media (max-width: 640px) {
+    .not-found-page h1 {
+        font-size: 4rem;
+    }
+}
